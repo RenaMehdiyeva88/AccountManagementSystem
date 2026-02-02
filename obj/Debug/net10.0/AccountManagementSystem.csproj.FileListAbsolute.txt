@@ -1,0 +1,14 @@
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\bin\Debug\net10.0\AccountManagementSystem.exe
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\bin\Debug\net10.0\AccountManagementSystem.deps.json
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\bin\Debug\net10.0\AccountManagementSystem.runtimeconfig.json
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\bin\Debug\net10.0\AccountManagementSystem.dll
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\bin\Debug\net10.0\AccountManagementSystem.pdb
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.AssemblyInfoInputs.cache
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.AssemblyInfo.cs
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.dll
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\refint\AccountManagementSystem.dll
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.pdb
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\AccountManagementSystem.genruntimeconfig.cache
+C:\Users\Emil\Desktop\AccountManagementSystem\AccountManagementSystem\obj\Debug\net10.0\ref\AccountManagementSystem.dll
